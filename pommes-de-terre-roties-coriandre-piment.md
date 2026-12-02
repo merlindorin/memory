@@ -24,10 +24,10 @@ keywords: recette, pommes de terre, rôties, four, coriandre, piment oiseau, acc
 
 1. Couper les pommes de terre en morceaux et les enrober d'huile d'olive et de sel.
 2. Les rôtir au four sur une plaque, sans les tasser, jusqu'à ce qu'elles soient dorées et croustillantes.
-3. Ajouter le piment oiseau et la coriandre, mélanger et servir.
+3. Une fois cuites, à la sortie du four seulement, ajouter le piment oiseau émincé et la coriandre. Mélanger et servir.
 
 ## Notes
 
 - À servir avec le [caviar d'aubergine](caviar-aubergine.md).
 - Repères (à ajuster) : 200-220°C, 35 à 45 minutes en retournant à mi-cuisson.
-- La coriandre à la sortie du four pour garder son parfum. Le piment émincé finement : en fin de cuisson il reste vif, ajouté plus tôt il infuse l'huile.
+- Coriandre et piment jamais pendant la cuisson : toujours après, pour garder la fraîcheur de la coriandre et le piquant vif du piment.
