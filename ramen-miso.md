@@ -10,6 +10,7 @@ keywords: recette, ramen, miso, bouillon de poulet, dashi, nouilles, pak choi
 
 - [Ingrédients](#ingrédients)
 - [Préparation](#préparation)
+- [Nouilles](#nouilles)
 - [Notes](#notes)
 
 ## Ingrédients
@@ -26,7 +27,7 @@ keywords: recette, ramen, miso, bouillon de poulet, dashi, nouilles, pak choi
 
 ### Nouilles
 
-- Nouilles chinoises ou nouilles à ramen
+- Nouilles à ramen alcalines (voir la section Nouilles ci-dessous)
 
 ### Garnitures (optionnelles)
 
@@ -45,6 +46,23 @@ keywords: recette, ramen, miso, bouillon de poulet, dashi, nouilles, pak choi
 5. En parallèle, cuire les nouilles à part dans de l'eau, puis les égoutter.
 6. Dresser les nouilles dans les bols, verser le bouillon, ajouter les enoki (1 minute dans le bouillon chaud suffit) et le pak choi braisé.
 7. Juste avant de servir : un peu d'ail cru écrasé très fin et de la coriandre.
+
+## Nouilles
+
+Le bon choix : des **nouilles alcalines** de blé, préparées à l'eau alcaline (kansui en japonais, jianshui en chinois). C'est ce qui leur donne leur couleur jaune, leur ressort et leur tenue dans le bouillon chaud. On les trouve fraîches (rayon frais des épiceries asiatiques) ou sèches, sous le nom « ramen » ou « chukamen ».
+
+Déjà testées :
+- **Nouilles fraîches Jianshui** (rayon frais, épicerie chinoise) : ça allait, sans plus. Ce sont pourtant des nouilles alcalines : essayer une autre épaisseur ou une autre marque.
+- **Nouilles de riz** : pas mal. Plus douces et moins élastiques, elles boivent vite le bouillon.
+
+À essayer :
+- **Nouilles de patate douce** (dangmyeon coréennes) : transparentes, très élastiques et glissantes. Les cuire à part, les rincer, et les mettre au dernier moment.
+
+À éviter :
+- **Les pâtes italiennes** (spaghetti, linguine) : sans eau alcaline, elles ramollissent vite et n'ont pas la bonne texture.
+- **Cuire les nouilles dans le bouillon** : l'amidon le trouble et l'épaissit.
+
+Les udon ou les soba marchent aussi, mais ça devient un autre plat.
 
 ## Notes
 
