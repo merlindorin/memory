@@ -4,7 +4,7 @@ date: 2026-12-02
 keywords: recette, batata harra, pommes de terre, rôties, coriandre, piment oiseau, ail, citron, libanais, mezzé
 ---
 
-> Les pommes de terre piquantes libanaises : rôties au four ou sautées à la poêle, puis relevées d'ail, de coriandre, de piment oiseau et de citron. Extraordinairement bon avec le caviar d'aubergine.
+> Les pommes de terre piquantes libanaises : rôties au four ou sautées à la poêle, puis relevées d'ail, de coriandre, de piment oiseau et de citron. Extraordinairement bon avec le baba ganoush.
 
 ## Table of Contents
 
@@ -36,5 +36,5 @@ keywords: recette, batata harra, pommes de terre, rôties, coriandre, piment ois
 
 - Batata harra veut dire « pommes de terre piquantes » en arabe. C'est un classique des mezzés libanais.
 - Coriandre et piment jamais pendant la cuisson : toujours après, pour garder la fraîcheur de la coriandre et le piquant vif du piment.
-- À servir avec le [caviar d'aubergine](caviar-aubergine.md), comme au Liban avec le baba ganoush et le houmous.
+- À servir avec le [baba ganoush](baba-ganoush.md) et le houmous, comme au Liban.
 - Repères (à ajuster) : au four 200-220°C, 35 à 45 minutes en retournant à mi-cuisson ; à la poêle 20 à 25 minutes à feu moyen.

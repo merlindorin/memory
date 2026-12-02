@@ -1,7 +1,7 @@
 ---
-title: Caviar d'aubergine
+title: Baba ganoush
 date: 2026-12-02
-keywords: recette, caviar d'aubergine, aubergine, tahini, ail, citron, apéritif, tartinade
+keywords: recette, baba ganoush, caviar d'aubergine, libanais, mezzé, aubergine, tahini, ail, citron, apéritif, tartinade
 ---
 
 > Aubergines rôties longtemps pour concentrer les saveurs, mixées avec citron, un peu de tahini, ail et huile d'olive.
@@ -31,9 +31,10 @@ keywords: recette, caviar d'aubergine, aubergine, tahini, ail, citron, apéritif
 
 ## Notes
 
+- C'est un baba ganoush : la purée d'aubergine rôtie au tahini des mezzés libanais. En France, on l'appelle souvent caviar d'aubergine.
 - La longue cuisson est la clé : elle concentre le goût de l'aubergine.
 - Le jus brunâtre qui s'écoule peut être amer : mieux vaut le jeter.
-- Pour une note fumée façon baba ganoush : finir quelques minutes sous le gril, ou griller la peau à la flamme.
+- Pour une note plus fumée : finir quelques minutes sous le gril, ou griller la peau à la flamme.
 - Pour plus de texture, mixer par à-coups ou hacher au couteau.
 - Servir avec un filet d'huile d'olive, du persil, du paprika fumé ou une pincée de cumin.
 - Se mange très bien avec les [batata harra](batata-harra.md).
