@@ -9,10 +9,36 @@ This repository stores various technical memories and solutions I want to captur
 #### December
 - **2026-12-02**: [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
 
+#### November
+- **2026-11-08**: [Gaufres n°20](gaufres-n20.md) - La recette de gaufres n°20 du carnet, au beurre noisette et au rhum vanillé
+- **2026-11-01**: [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
+
+#### October
+- **2026-10-25**: [Tarte tatin](tarte-tatin.md) - Tarte tatin aux pommes, caramel à sec puis beurre demi-sel, sous une pâte brisée
+- **2026-10-23**: [Salsa verde noisettes-câpres](salsa-verde-noisettes-capres.md) - Salsa verde aux noisettes torréfiées et câpres frites, servie sur un romanesco rôti
+- **2026-10-16**: [Quatre-quarts](quatre-quarts.md) - Le quatre-quarts au beurre demi-sel, blancs montés en neige, qui est sorti parfait
+- **2026-10-05**: [Pâte à crêpes à la bière ambrée](pate-a-crepes.md) - Pâte à crêpes adaptée de Pierre Hermé, avec de la bière ambrée, préparée la veille
+
+#### September
+- **2026-09-05**: [Confiture de prune (petite quantité)](confiture-prune.md) - Un petit pot de confiture de prune, avec de l'acide citrique à la place du citron
+
+#### April
+- **2026-04-05**: [Gâteau à l'ananas](gateau-ananas.md) - La recette de famille du gâteau renversé à l'ananas, sur un fond de caramel
+- **2026-04-05**: [Crème d'artichaut](creme-artichaut.md) - Crème d'artichauts violets poêlés, mixés avec un peu de parmesan et d'ail
+
+#### February
+- **2026-02-15**: [Moutarde maison à l'ancienne](moutarde-a-l-ancienne.md) - Moutarde à l'ancienne aux graines jaunes et noires, trempées puis mûries au frigo
+- **2026-02-08**: [Noix de cajou grillées au curry](noix-de-cajou-curry.md) - Noix de cajou enrobées d'épices au blanc d'œuf, grillées au four pour l'apéro
+- **2026-02-07**: [Kimchi](kimchi.md) - Kimchi maison au chou napa, radis et oignon vert. Résultat correct mais pas dingue, à ajuster
+
 #### January
+- **2026-01-03**: [Galette des rois](galette-des-rois.md) - Galette frangipane pur beurre, avec les astuces pour qu'elle ne s'ouvre pas à la cuisson
 - **2026-01-01**: [Gratin de chayotes, poireaux et fregola](gratin-chayotes-poireaux-fregola.md) - Recette de gratin réconfortant avec béchamel à la muscade
 
 ### 2025
+
+#### September
+- **2025-09-22**: [Béchamel et sauce Mornay](bechamel-mornay.md) - La béchamel de base au roux, et sa variante Mornay enrichie au fromage pour les gratins
 
 #### July
 - **2025-07-04**: [Terminal Setup with iTerm2, Zsh, and Powerlevel10k](terminal-setup-iterm2-zsh.md) - Comprehensive terminal setup for macOS development
@@ -33,9 +59,23 @@ This repository stores various technical memories and solutions I want to captur
 - [Using Sharpie Gold Pen as Pottery Glaze Resist](pottery-glaze-resist-sharpie-gold.md) - Alternative glaze resist technique using Sharpie gold pens
 
 ### Cuisine
-- [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
+- [Béchamel et sauce Mornay](bechamel-mornay.md) - La béchamel de base au roux, et sa variante Mornay enrichie au fromage pour les gratins
+- [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
+- [Confiture de prune (petite quantité)](confiture-prune.md) - Un petit pot de confiture de prune, avec de l'acide citrique à la place du citron
+- [Crème d'artichaut](creme-artichaut.md) - Crème d'artichauts violets poêlés, mixés avec un peu de parmesan et d'ail
+- [Galette des rois](galette-des-rois.md) - Galette frangipane pur beurre, avec les astuces pour qu'elle ne s'ouvre pas à la cuisson
+- [Gaufres n°20](gaufres-n20.md) - La recette de gaufres n°20 du carnet, au beurre noisette et au rhum vanillé
 - [Gratin de chayotes, poireaux et fregola](gratin-chayotes-poireaux-fregola.md) - Recette de gratin réconfortant avec béchamel à la muscade
+- [Gâteau à l'ananas](gateau-ananas.md) - La recette de famille du gâteau renversé à l'ananas, sur un fond de caramel
+- [Kimchi](kimchi.md) - Kimchi maison au chou napa, radis et oignon vert. Résultat correct mais pas dingue, à ajuster
+- [Moutarde maison à l'ancienne](moutarde-a-l-ancienne.md) - Moutarde à l'ancienne aux graines jaunes et noires, trempées puis mûries au frigo
+- [Noix de cajou grillées au curry](noix-de-cajou-curry.md) - Noix de cajou enrobées d'épices au blanc d'œuf, grillées au four pour l'apéro
+- [Pâte à crêpes à la bière ambrée](pate-a-crepes.md) - Pâte à crêpes adaptée de Pierre Hermé, avec de la bière ambrée, préparée la veille
+- [Quatre-quarts](quatre-quarts.md) - Le quatre-quarts au beurre demi-sel, blancs montés en neige, qui est sorti parfait
 - [Raïta à la coriandre](raita-coriandre.md) - Sauce fraîche au yaourt pour accompagner currys et plats épicés
+- [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
+- [Salsa verde noisettes-câpres](salsa-verde-noisettes-capres.md) - Salsa verde aux noisettes torréfiées et câpres frites, servie sur un romanesco rôti
+- [Tarte tatin](tarte-tatin.md) - Tarte tatin aux pommes, caramel à sec puis beurre demi-sel, sous une pâte brisée
 
 ### Development Tools
 - [Terminal Setup with iTerm2, Zsh, and Powerlevel10k](terminal-setup-iterm2-zsh.md) - Comprehensive terminal setup for macOS development
