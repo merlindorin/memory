@@ -9,6 +9,7 @@ This repository stores various technical memories and solutions I want to captur
 #### December
 - **2026-12-02**: [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
 - **2026-12-02**: [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
+- **2026-12-02**: [Ramen au miso](ramen-miso.md) - Ramen au miso sur le bouillon de poulet maison réduit, avec dashi, carotte très fine et garnitures au choix
 
 #### November
 - **2026-11-29**: [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
@@ -94,6 +95,7 @@ This repository stores various technical memories and solutions I want to captur
 - [Noix de cajou grillées au curry](noix-de-cajou-curry.md) - Noix de cajou enrobées d'épices au blanc d'œuf, grillées au four pour l'apéro
 - [Pâte à crêpes à la bière ambrée](pate-a-crepes.md) - Pâte à crêpes adaptée de Pierre Hermé, avec de la bière ambrée, préparée la veille
 - [Quatre-quarts](quatre-quarts.md) - Le quatre-quarts au beurre demi-sel, blancs montés en neige, qui est sorti parfait
+- [Ramen au miso](ramen-miso.md) - Ramen au miso sur le bouillon de poulet maison réduit, avec dashi, carotte très fine et garnitures au choix
 - [Raïta à la coriandre](raita-coriandre.md) - Sauce fraîche au yaourt pour accompagner currys et plats épicés
 - [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
 - [Salsa verde noisettes-câpres](salsa-verde-noisettes-capres.md) - Salsa verde aux noisettes torréfiées et câpres frites, servie sur un romanesco rôti
