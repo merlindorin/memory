@@ -20,7 +20,7 @@ keywords: recette, houmous, hummus, pois chiches, tahini, citron, glaçon, liban
 - 2 à 3 c. à soupe de tahini
 - Le jus d'un ½ à 1 citron
 - 1 gousse d'ail
-- ½ c. à café de cumin (indispensable)
+- ½ c. à café de cumin (optionnel, mais très bon)
 - Sel
 
 ### Mes extras (optionnels)
@@ -41,7 +41,7 @@ keywords: recette, houmous, hummus, pois chiches, tahini, citron, glaçon, liban
 
 ## Notes
 
-- Le cumin est indispensable : c'est lui qui donne tout son caractère au houmous. Une pincée sur le dessus en finition marche aussi.
+- Le cumin est optionnel, mais vraiment très bon : il donne beaucoup de caractère au houmous. Une pincée sur le dessus en finition marche aussi.
 - Le glaçon est une vraie astuce : la texture devient plus aérienne et plus lisse.
 - Le citron vert, en plus ou à la place d'une partie du citron jaune, est très bon.
 - Pour un houmous encore plus lisse : retirer la peau des pois chiches, ou les cuire quelques minutes avec une pincée de bicarbonate.
