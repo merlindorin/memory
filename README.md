@@ -12,6 +12,7 @@ This repository stores various technical memories and solutions I want to captur
 - **2026-12-02**: [Ramen au miso](ramen-miso.md) - Ramen au miso sur le bouillon de poulet maison réduit, avec dashi, carotte très fine et garnitures au choix
 - **2026-12-02**: [Baba ganoush](baba-ganoush.md) - Aubergines rôties longtemps pour concentrer les saveurs, mixées avec citron, un peu de tahini, ail et huile d'olive
 - **2026-12-02**: [Batata harra](batata-harra.md) - Les pommes de terre piquantes libanaises, avec ail, coriandre, piment oiseau et citron
+- **2026-12-02**: [Houmous](houmous.md) - Houmous crémeux mixé avec un glaçon, fini à l'huile d'olive et au tahini, avec parfois une touche de citron vert
 
 #### November
 - **2026-11-29**: [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
@@ -92,6 +93,7 @@ This repository stores various technical memories and solutions I want to captur
 - [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
 - [Gratin de chayotes, poireaux et fregola](gratin-chayotes-poireaux-fregola.md) - Recette de gratin réconfortant avec béchamel à la muscade
 - [Gâteau à l'ananas](gateau-ananas.md) - La recette de famille du gâteau renversé à l'ananas, sur un fond de caramel
+- [Houmous](houmous.md) - Houmous crémeux mixé avec un glaçon, fini à l'huile d'olive et au tahini, avec parfois une touche de citron vert
 - [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
 - [Kimchi](kimchi.md) - Kimchi maison au chou napa, radis et oignon vert. Résultat correct mais pas dingue, à ajuster
 - [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel

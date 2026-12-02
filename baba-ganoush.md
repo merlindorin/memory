@@ -31,6 +31,7 @@ keywords: recette, baba ganoush, caviar d'aubergine, libanais, mezzé, aubergine
 
 ## Notes
 
+- Mezzé avec le [houmous](houmous.md) et la [batata harra](batata-harra.md).
 - C'est un baba ganoush : la purée d'aubergine rôtie au tahini des mezzés libanais. En France, on l'appelle souvent caviar d'aubergine.
 - La longue cuisson est la clé : elle concentre le goût de l'aubergine.
 - Le jus brunâtre qui s'écoule peut être amer : mieux vaut le jeter.
