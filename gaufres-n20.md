@@ -1,6 +1,6 @@
 ---
 title: Gaufres n°20
-date: 2026-11-08
+date: inconnue
 keywords: recette, gaufres, beurre noisette, rhum, carnet
 ---
 

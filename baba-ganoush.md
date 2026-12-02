@@ -1,6 +1,6 @@
 ---
 title: Baba ganoush
-date: 2026-12-02
+date: inconnue
 keywords: recette, baba ganoush, caviar d'aubergine, libanais, mezzé, aubergine, tahini, ail, citron, apéritif, tartinade
 ---
 

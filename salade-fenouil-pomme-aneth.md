@@ -1,6 +1,6 @@
 ---
 title: Salade de fenouil, pomme et oignon rouge à l'aneth
-date: 2026-12-02
+date: inconnue
 keywords: recette, salade, fenouil, pomme, oignon rouge, aneth, citron, crudités
 ---
 

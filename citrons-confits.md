@@ -1,6 +1,6 @@
 ---
 title: Citrons confits au sel
-date: 2026-03-22
+date: inconnue
 keywords: recette, citrons confits, sel, saumure, fermentation, condiment, marocain
 ---
 
@@ -41,4 +41,4 @@ keywords: recette, citrons confits, sel, saumure, fermentation, condiment, maroc
 - Rincer avant usage et saler le plat seulement à la fin.
 - Un voile blanc en surface est normal et se retire. Moisissure duveteuse ou colorée, ou odeur bizarre : on jette.
 - Utilisés dans le [tajine de poulet aux olives](tajine-poulet-olives-citron-confit.md).
-- Date approximative : bocal lancé autour de mars 2026.
+- Date inconnue : bocal lancé au printemps 2026 environ, mangé après 6 mois.

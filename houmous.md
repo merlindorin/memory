@@ -1,6 +1,6 @@
 ---
 title: Houmous
-date: 2026-12-02
+date: inconnue
 keywords: recette, houmous, hummus, pois chiches, tahini, citron, glaçon, libanais, mezzé
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Béchamel et sauce Mornay
-date: 2025-09-22
+date: inconnue
 keywords: recette, sauce, béchamel, mornay, roux, gratin, fromage
 ---
 

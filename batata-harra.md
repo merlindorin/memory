@@ -1,6 +1,6 @@
 ---
 title: Batata harra
-date: 2026-12-02
+date: inconnue
 keywords: recette, batata harra, pommes de terre, rôties, coriandre, piment oiseau, ail, citron, libanais, mezzé
 ---
 
