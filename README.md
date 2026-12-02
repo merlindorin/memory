@@ -36,6 +36,7 @@ This repository stores various technical memories and solutions I want to captur
 - **2026-04-05**: [Crème d'artichaut](creme-artichaut.md) - Crème d'artichauts violets poêlés, mixés avec un peu de parmesan et d'ail
 
 #### March
+- **2026-03-22**: [Citrons confits au sel](citrons-confits.md) - Citrons confits classiques au gros sel, en deux phases : sel seul, puis complétés de saumure. Excellents après 6 mois
 - **2026-03-07**: [Amaretti](amaretti.md) - Biscuits aux amandes moelleux, la recette d'Eva, très bons
 
 #### February
@@ -77,6 +78,7 @@ This repository stores various technical memories and solutions I want to captur
 - [Béchamel et sauce Mornay](bechamel-mornay.md) - La béchamel de base au roux, et sa variante Mornay enrichie au fromage pour les gratins
 - [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
 - [Cinq-épices chinois](cinq-epices.md) - Mélange cinq-épices maison, fait en grande quantité (x4), épices grillées à sec puis moulues
+- [Citrons confits au sel](citrons-confits.md) - Citrons confits classiques au gros sel, en deux phases : sel seul, puis complétés de saumure. Excellents après 6 mois
 - [Compote rhubarbe-pomme](compote-rhubarbe-pomme.md) - Compote 30% rhubarbe, 70% pomme, juste assez sucrée pour équilibrer l'acidité
 - [Confiture de prune (petite quantité)](confiture-prune.md) - Un petit pot de confiture de prune, avec de l'acide citrique à la place du citron
 - [Crème d'artichaut](creme-artichaut.md) - Crème d'artichauts violets poêlés, mixés avec un peu de parmesan et d'ail
