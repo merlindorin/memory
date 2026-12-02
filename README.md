@@ -8,8 +8,11 @@ This repository stores various technical memories and solutions I want to captur
 
 #### December
 - **2026-12-02**: [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
+- **2026-12-02**: [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
 
 #### November
+- **2026-11-29**: [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
+- **2026-11-29**: [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
 - **2026-11-08**: [Gaufres n°20](gaufres-n20.md) - La recette de gaufres n°20 du carnet, au beurre noisette et au rhum vanillé
 - **2026-11-01**: [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
 
@@ -65,9 +68,12 @@ This repository stores various technical memories and solutions I want to captur
 - [Crème d'artichaut](creme-artichaut.md) - Crème d'artichauts violets poêlés, mixés avec un peu de parmesan et d'ail
 - [Galette des rois](galette-des-rois.md) - Galette frangipane pur beurre, avec les astuces pour qu'elle ne s'ouvre pas à la cuisson
 - [Gaufres n°20](gaufres-n20.md) - La recette de gaufres n°20 du carnet, au beurre noisette et au rhum vanillé
+- [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
 - [Gratin de chayotes, poireaux et fregola](gratin-chayotes-poireaux-fregola.md) - Recette de gratin réconfortant avec béchamel à la muscade
 - [Gâteau à l'ananas](gateau-ananas.md) - La recette de famille du gâteau renversé à l'ananas, sur un fond de caramel
+- [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
 - [Kimchi](kimchi.md) - Kimchi maison au chou napa, radis et oignon vert. Résultat correct mais pas dingue, à ajuster
+- [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
 - [Moutarde maison à l'ancienne](moutarde-a-l-ancienne.md) - Moutarde à l'ancienne aux graines jaunes et noires, trempées puis mûries au frigo
 - [Noix de cajou grillées au curry](noix-de-cajou-curry.md) - Noix de cajou enrobées d'épices au blanc d'œuf, grillées au four pour l'apéro
 - [Pâte à crêpes à la bière ambrée](pate-a-crepes.md) - Pâte à crêpes adaptée de Pierre Hermé, avec de la bière ambrée, préparée la veille

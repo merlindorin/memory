@@ -50,3 +50,4 @@ keywords: recette, kimchi, fermentation, chou chinois, coréen, gochugaru
 
 - Résultat jugé « pas dingue » : recette à retravailler.
 - Meilleur après 1 à 2 semaines au frigo. Se conserve 2-3 mois.
+- Version améliorée de novembre 2026 : [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md).
