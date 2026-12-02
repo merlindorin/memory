@@ -10,6 +10,7 @@ This repository stores various technical memories and solutions I want to captur
 - **2026-12-02**: [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
 - **2026-12-02**: [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
 - **2026-12-02**: [Ramen au miso](ramen-miso.md) - Ramen au miso sur le bouillon de poulet maison réduit, avec dashi, carotte très fine et garnitures au choix
+- **2026-12-02**: [Caviar d'aubergine](caviar-aubergine.md) - Aubergines rôties longtemps pour concentrer les saveurs, mixées avec citron, un peu de tahini, ail et huile d'olive
 
 #### November
 - **2026-11-29**: [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
@@ -78,6 +79,7 @@ This repository stores various technical memories and solutions I want to captur
 - [Bouillon de poulet](bouillon-de-poulet.md) - Bouillon de poulet maison avec la carcasse et le cou, 1h30 sous pression puis dégraissé et réduit
 - [Béchamel et sauce Mornay](bechamel-mornay.md) - La béchamel de base au roux, et sa variante Mornay enrichie au fromage pour les gratins
 - [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
+- [Caviar d'aubergine](caviar-aubergine.md) - Aubergines rôties longtemps pour concentrer les saveurs, mixées avec citron, un peu de tahini, ail et huile d'olive
 - [Cinq-épices chinois](cinq-epices.md) - Mélange cinq-épices maison, fait en grande quantité (x4), épices grillées à sec puis moulues
 - [Citrons confits au sel](citrons-confits.md) - Citrons confits classiques au gros sel, en deux phases : sel seul, puis complétés de saumure. Excellents après 6 mois
 - [Compote rhubarbe-pomme](compote-rhubarbe-pomme.md) - Compote 30% rhubarbe, 70% pomme, juste assez sucrée pour équilibrer l'acidité
