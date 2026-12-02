@@ -13,6 +13,7 @@ This repository stores various technical memories and solutions I want to captur
 #### November
 - **2026-11-29**: [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
 - **2026-11-29**: [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
+- **2026-11-14**: [Tajine de poulet aux olives et citron confit](tajine-poulet-olives-citron-confit.md) - Tajine de poulet en cocotte au four, olives violettes, citron confit maison et pommes de terre, peau croustillante au gril
 - **2026-11-08**: [Gaufres n°20](gaufres-n20.md) - La recette de gaufres n°20 du carnet, au beurre noisette et au rhum vanillé
 - **2026-11-01**: [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
 
@@ -81,6 +82,7 @@ This repository stores various technical memories and solutions I want to captur
 - [Raïta à la coriandre](raita-coriandre.md) - Sauce fraîche au yaourt pour accompagner currys et plats épicés
 - [Salade de fenouil, pomme et oignon rouge à l'aneth](salade-fenouil-pomme-aneth.md) - Salade croquante de fenouil mariné au citron, pomme et aneth
 - [Salsa verde noisettes-câpres](salsa-verde-noisettes-capres.md) - Salsa verde aux noisettes torréfiées et câpres frites, servie sur un romanesco rôti
+- [Tajine de poulet aux olives et citron confit](tajine-poulet-olives-citron-confit.md) - Tajine de poulet en cocotte au four, olives violettes, citron confit maison et pommes de terre, peau croustillante au gril
 - [Tarte tatin](tarte-tatin.md) - Tarte tatin aux pommes, caramel à sec puis beurre demi-sel, sous une pâte brisée
 
 ### Development Tools
