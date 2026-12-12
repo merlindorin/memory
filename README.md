@@ -7,11 +7,11 @@ This repository stores various technical memories and solutions I want to captur
 ### 2026
 
 #### December
+- **2026-12-02**: [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
 - **2026-12-02**: [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
 
 #### November
 - **2026-11-29**: [Moutarde de Dijon maison](moutarde-de-dijon.md) - Moutarde de Dijon classique et lisse : graines brunes, vin blanc, vinaigre et sel
-- **2026-11-29**: [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
 - **2026-11-14**: [Tajine de poulet aux olives et citron confit](tajine-poulet-olives-citron-confit.md) - Tajine de poulet en cocotte au four, olives violettes, citron confit maison et pommes de terre, peau croustillante au gril
 - **2026-11-09**: [Bouillon de poulet](bouillon-de-poulet.md) - Bouillon de poulet maison avec la carcasse et le cou, 1h30 sous pression puis dégraissé et réduit
 - **2026-11-07**: [Spéculoos à la vergeoise et au miel](speculoos.md) - Spéculoos à la vergeoise et au miel, pâte roulée en boudin puis tranchée, avec le mélange d'épices maison

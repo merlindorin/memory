@@ -1,6 +1,6 @@
 ---
 title: Kimchi de chou (baechu-kimchi)
-date: 2026-11-29
+date: 2026-12-02
 keywords: recette, kimchi, fermentation, chou chinois, coréen, gochugaru, nashi
 ---
 
@@ -55,6 +55,7 @@ keywords: recette, kimchi, fermentation, chou chinois, coréen, gochugaru, nashi
 ## Notes
 
 - Par rapport à la version de février : poire et oignon dans la pâte, et le saeujeot n'est plus optionnel.
+- Fait le 2 décembre 2026 sans saeujeot (introuvable en magasin).
 - Gros sel sans iode ni antiagglomérant, sinon le kimchi ramollit et devient amer.
 - Le gochugaru est le piment en poudre, pas le gochujang (la pâte).
 - Vraiment bon après 1 à 2 semaines au frigo.
