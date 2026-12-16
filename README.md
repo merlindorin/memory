@@ -7,6 +7,7 @@ This repository stores various technical memories and solutions I want to captur
 ### 2026
 
 #### December
+- **2026-12-16**: [Brioches vendéennes nature, chocolat et pralines roses](brioche-vendeenne.md) - Une pâte à brioche vendéenne pour 3 tresses (nature, chocolat, pralines roses), pointage d'une nuit au frigo
 - **2026-12-02**: [Kimchi de chou (baechu-kimchi)](kimchi-baechu.md) - Deuxième version du kimchi, avec poire nashi et oignon dans la pâte et le saeujeot obligatoire
 - **2026-12-02**: [Ginger beer au ginger bug](ginger-beer.md) - Environ 2,5L de ginger beer fermentée au ginger bug, avec du gingembre fraîchement récolté et du gingembre classique
 
@@ -79,6 +80,7 @@ This repository stores various technical memories and solutions I want to captur
 - [Amaretti](amaretti.md) - Biscuits aux amandes moelleux, la recette d'Eva, très bons
 - [Baba ganoush](baba-ganoush.md) - Aubergines rôties longtemps pour concentrer les saveurs, mixées avec citron, un peu de tahini, ail et huile d'olive
 - [Batata harra](batata-harra.md) - Les pommes de terre piquantes libanaises, avec ail, coriandre, piment oiseau et citron
+- [Brioches vendéennes nature, chocolat et pralines roses](brioche-vendeenne.md) - Une pâte à brioche vendéenne pour 3 tresses (nature, chocolat, pralines roses), pointage d'une nuit au frigo
 - [Bouillon de poulet](bouillon-de-poulet.md) - Bouillon de poulet maison avec la carcasse et le cou, 1h30 sous pression puis dégraissé et réduit
 - [Béchamel et sauce Mornay](bechamel-mornay.md) - La béchamel de base au roux, et sa variante Mornay enrichie au fromage pour les gratins
 - [Caramel beurre salé](caramel-beurre-sale.md) - Caramel au beurre salé coulant, à garder en pot pour crêpes et desserts
